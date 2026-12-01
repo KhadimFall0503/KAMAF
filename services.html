@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services et informations | KAMAF</title>
+  <meta name="description" content="Livraison, retours, garantie et assistance.">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable position-fixed top-0 start-0 z-3 btn btn-primaire m-2" style="z-index:2000!important" href="#contenu">Aller au contenu</a>
+
+  <header>
+    <nav class="navbar navbar-expand-xxl navbar-dark bg-dark fixed-top barre-nav" data-bs-theme="dark" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand marque" href="menu.html">
+          KAMAF<span class="point">.</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="menu.html">Accueil</a></li><li class="nav-item"><a class="nav-link" href="produits.html">Produits</a></li><li class="nav-item"><a class="nav-link active" aria-current="page" href="services.html">Services</a></li><li class="nav-item"><a class="nav-link" href="a-propos.html">À propos</a></li><li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <form class="recherche-nav me-xxl-3 my-2 my-xxl-0" action="produits.html" method="get" role="search">
+            <div class="input-group">
+              <input class="form-control" type="search" name="q" placeholder="Rechercher…" aria-label="Rechercher un produit par mots-clés">
+              <button class="btn btn-contour" type="submit">OK</button>
+            </div>
+          </form>
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <a class="btn btn-sm btn-contour" id="lien-connexion" href="connexion.html">Connexion</a>
+            <a class="btn btn-sm btn-contour" href="inscription.html">Inscription</a>
+            <a class="btn btn-sm btn-primaire" href="panier.html">Panier <span class="badge badge-panier ms-1 border" id="compteur-panier">0</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="container pt-5 pb-4 text-center">
+      <p class="sur-titre">Informations</p>
+      <h1 class="display-5">Services</h1>
+      <p class="lead text-doux mx-auto" style="max-width:640px">Tout ce qu'il faut savoir avant et après votre achat.</p>
+    </section>
+    <div class="container pb-5">
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-4"><a class="btn btn-contour" href="#livraison">Politique de livraison</a><a class="btn btn-contour" href="#retour">Politique de retour</a><a class="btn btn-contour" href="#garantie">Garantie</a><a class="btn btn-contour" href="#support">Support et assistance</a></div>
+      <div class="row g-4"><div class="col-md-6"><section class="bloc carte-anim h-100" id="livraison"><span class="numero mb-3">01</span><h2 class="h4">Politique de livraison</h2><ul class="text-doux mb-0"><li>Préparation des commandes en 1 à 2 jours ouvrables.</li><li>Livraison standard au Canada en 3 à 7 jours ouvrables.</li><li>9,99 $ par commande, gratuite à partir de 100 $ avant taxes.</li><li>Un numéro de suivi est transmis à l'expédition.</li></ul></section></div><div class="col-md-6"><section class="bloc carte-anim h-100" id="retour"><span class="numero mb-3">02</span><h2 class="h4">Politique de retour</h2><ul class="text-doux mb-0"><li>Retour accepté dans les 30 jours suivant la réception.</li><li>Produit complet, en bon état et dans son emballage d'origine.</li><li>Remboursement sur le mode de paiement initial en 5 à 10 jours ouvrables.</li><li>Les écouteurs ouverts ne sont repris qu'en cas de défaut.</li></ul></section></div><div class="col-md-6"><section class="bloc carte-anim h-100" id="garantie"><span class="numero mb-3">03</span><h2 class="h4">Garantie</h2><ul class="text-doux mb-0"><li>Garantie limitée d'un an sur tous les produits, en plus des garanties légales.</li><li>Couvre les défauts de fabrication en usage normal.</li><li>Exclut les chutes, les dommages liquides hors indice de résistance et les modifications.</li><li>Réparation, remplacement ou remboursement selon le cas.</li></ul></section></div><div class="col-md-6"><section class="bloc carte-anim h-100" id="support"><span class="numero mb-3">04</span><h2 class="h4">Support et assistance</h2><ul class="text-doux mb-0"><li>Du lundi au vendredi, de 9 h à 17 h (heure de l'Est).</li><li>Courriel : soutien@kamaf.example</li><li>Téléphone : 514-555-0100</li><li>Consultez aussi la FAQ ou le formulaire de contact.</li></ul></section></div></div>
+      <p class="text-center mt-4"><a class="btn btn-primaire" href="contact.html">Contacter le support</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <p class="marque fs-5 mb-2">KAMAF</p>
+          <p class="text-doux">Des objets technologiques sobres, utiles et durables. Montréal, Québec.</p>
+        </div>
+        <div class="col-6 col-lg-2"><h2 class="h6">Boutique</h2><ul class="list-unstyled"><li><a href="produits.html">Catalogue</a></li><li><a href="panier.html">Panier</a></li><li><a href="services.html">Services</a></li></ul></div>
+        <div class="col-6 col-lg-3"><h2 class="h6">Mon compte</h2><ul class="list-unstyled"><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li></ul></div>
+        <div class="col-6 col-lg-3"><h2 class="h6">Informations</h2><ul class="list-unstyled"><li><a href="a-propos.html">À propos</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="a-propos.html#mentions">Mentions légales</a></li></ul></div>
+      </div>
+      <hr>
+      <p class="small text-doux mb-0">© 2026 KAMAF. Boutique fictive.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="btn btn-primaire haut-page" id="haut-page" aria-label="Revenir en haut de la page">↑</button>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="zone-notifications" aria-live="polite"></div>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/produits.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

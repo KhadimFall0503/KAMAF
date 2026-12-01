@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscription | KAMAF</title>
+  <meta name="description" content="Créez votre compte client KAMAF.">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable position-fixed top-0 start-0 z-3 btn btn-primaire m-2" style="z-index:2000!important" href="#contenu">Aller au contenu</a>
+
+  <header>
+    <nav class="navbar navbar-expand-xxl navbar-dark bg-dark fixed-top barre-nav" data-bs-theme="dark" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand marque" href="menu.html">
+          KAMAF<span class="point">.</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="menu.html">Accueil</a></li><li class="nav-item"><a class="nav-link" href="produits.html">Produits</a></li><li class="nav-item"><a class="nav-link" href="services.html">Services</a></li><li class="nav-item"><a class="nav-link" href="a-propos.html">À propos</a></li><li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <form class="recherche-nav me-xxl-3 my-2 my-xxl-0" action="produits.html" method="get" role="search">
+            <div class="input-group">
+              <input class="form-control" type="search" name="q" placeholder="Rechercher…" aria-label="Rechercher un produit par mots-clés">
+              <button class="btn btn-contour" type="submit">OK</button>
+            </div>
+          </form>
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <a class="btn btn-sm btn-contour" id="lien-connexion" href="connexion.html">Connexion</a>
+            <a class="btn btn-sm btn-contour" href="inscription.html">Inscription</a>
+            <a class="btn btn-sm btn-primaire" href="panier.html">Panier <span class="badge badge-panier ms-1 border" id="compteur-panier">0</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="container pt-5 pb-4 text-center">
+      <p class="sur-titre">Compte client</p>
+      <h1 class="display-5">Créer un compte</h1>
+      <p class="lead text-doux mx-auto" style="max-width:640px">Les champs marqués d'un astérisque (*) sont obligatoires.</p>
+    </section>
+    <section class="container pb-5" style="max-width:820px">
+      <div class="alerte d-none mb-3" id="message-inscription" role="alert"></div>
+      <form class="bloc" id="formulaire-inscription" novalidate>
+        <div class="row g-3">
+          <div class="col-md-6"><label class="form-label" for="nom">Nom <span aria-hidden="true">*</span></label><input class="form-control" type="text" id="nom" name="nom" required autocomplete="family-name"><div class="invalid-feedback">Ce champ est obligatoire.</div></div>
+          <div class="col-md-6"><label class="form-label" for="prenom">Prénom <span aria-hidden="true">*</span></label><input class="form-control" type="text" id="prenom" name="prenom" required autocomplete="given-name"><div class="invalid-feedback">Ce champ est obligatoire.</div></div>
+          <div class="col-12"><label class="form-label" for="adresse">Adresse <span aria-hidden="true">*</span></label><input class="form-control" type="text" id="adresse" name="adresse" required autocomplete="street-address" placeholder="123, rue Exemple"><div class="invalid-feedback">Ce champ est obligatoire.</div></div>
+          <div class="col-md-6"><label class="form-label" for="telephone">Téléphone <span aria-hidden="true">*</span></label><input class="form-control" type="tel" id="telephone" name="telephone" required autocomplete="tel" placeholder="514-555-0123" pattern="\+?[0-9 .\(\)\-]{8,20}"><div class="invalid-feedback">Entrez un numéro valide (au moins 8 chiffres).</div></div>
+          <div class="col-md-6"><label class="form-label" for="courriel">Courriel <span aria-hidden="true">*</span></label><input class="form-control" type="email" id="courriel" name="courriel" required autocomplete="email" placeholder="nom@exemple.com" pattern="[^@\s]+@[^@\s]+\.[^@\s]+"><div class="invalid-feedback">Entrez une adresse courriel valide.</div></div>
+          <fieldset class="col-12"><legend class="form-label fs-6">Sexe <span aria-hidden="true">*</span></legend><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="sexe" id="sexe-f" value="f" required><label class="form-check-label" for="sexe-f">Femme</label></div><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="sexe" id="sexe-h" value="h" required><label class="form-check-label" for="sexe-h">Homme</label></div><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="sexe" id="sexe-a" value="a" required><label class="form-check-label" for="sexe-a">Autre</label></div></fieldset>
+          <div class="col-md-6"><label class="form-label" for="pays">Pays <span aria-hidden="true">*</span></label><select class="form-select" id="pays" name="pays" required><option value="">Sélectionnez un pays</option><optgroup label="Amérique"><option value="CA">Canada</option><option value="US">États-Unis</option><option value="MX">Mexique</option><option value="BR">Brésil</option></optgroup><optgroup label="Europe"><option value="FR">France</option><option value="BE">Belgique</option><option value="CH">Suisse</option></optgroup><optgroup label="Afrique"><option value="DZ">Algérie</option><option value="MA">Maroc</option><option value="TN">Tunisie</option><option value="SN">Sénégal</option></optgroup><optgroup label="Asie"><option value="LB">Liban</option><option value="VN">Vietnam</option></optgroup></select><div class="invalid-feedback">Choisissez un pays.</div></div>
+          <div class="col-md-6"><label class="form-label" for="ville">Ville <span aria-hidden="true">*</span></label><select class="form-select" id="ville" name="ville" required disabled><option value="">Choisissez d'abord un pays</option></select></div>
+          <div class="col-12"><hr><h2 class="h5">Identifiants de connexion</h2></div>
+          <div class="col-12"><label class="form-label" for="utilisateur">Nom d'utilisateur (facultatif)</label><input class="form-control" type="text" id="utilisateur" name="utilisateur" autocomplete="username" pattern="[A-Za-z0-9_.\-]{3,20}"><div class="invalid-feedback">3 à 20 caractères : lettres, chiffres, point, tiret ou soulignement.</div></div>
+          <div class="col-md-6"><label class="form-label" for="mdp">Mot de passe <span aria-hidden="true">*</span></label><input class="form-control" type="password" id="mdp" name="mdp" required data-mdp minlength="8" autocomplete="new-password"><div class="invalid-feedback">Au moins 8 caractères.</div></div>
+          <div class="col-md-6"><label class="form-label" for="mdp2">Confirmer le mot de passe <span aria-hidden="true">*</span></label><input class="form-control" type="password" id="mdp2" name="mdp2" required data-mdp autocomplete="new-password"><div class="invalid-feedback">Les mots de passe doivent être identiques.</div></div>
+          <div class="col-12 form-check ms-2"><input class="form-check-input" type="checkbox" id="voir" data-afficher-mdp><label class="form-check-label" for="voir">Afficher les mots de passe</label></div>
+          <div class="col-12 d-flex flex-wrap gap-3 mt-4"><button class="btn btn-primaire btn-lg" type="submit">Créer compte</button><button class="btn btn-contour btn-lg" type="reset">Annuler</button></div>
+        </div>
+      </form>
+      <p class="text-center text-doux mt-3">Déjà inscrit ? <a href="connexion.html">Se connecter</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <p class="marque fs-5 mb-2">KAMAF</p>
+          <p class="text-doux">Des objets technologiques sobres, utiles et durables. Montréal, Québec.</p>
+        </div>
+        <div class="col-6 col-lg-2"><h2 class="h6">Boutique</h2><ul class="list-unstyled"><li><a href="produits.html">Catalogue</a></li><li><a href="panier.html">Panier</a></li><li><a href="services.html">Services</a></li></ul></div>
+        <div class="col-6 col-lg-3"><h2 class="h6">Mon compte</h2><ul class="list-unstyled"><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li></ul></div>
+        <div class="col-6 col-lg-3"><h2 class="h6">Informations</h2><ul class="list-unstyled"><li><a href="a-propos.html">À propos</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="a-propos.html#mentions">Mentions légales</a></li></ul></div>
+      </div>
+      <hr>
+      <p class="small text-doux mb-0">© 2026 KAMAF. Boutique fictive.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="btn btn-primaire haut-page" id="haut-page" aria-label="Revenir en haut de la page">↑</button>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="zone-notifications" aria-live="polite"></div>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/produits.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

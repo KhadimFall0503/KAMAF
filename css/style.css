@@ -1,0 +1,169 @@
+/* ==========================================================
+   KAMAF — Feuille de style principale
+   Charte graphique : noir et blanc (navigation sombre, pages blanches)
+   ========================================================== */
+
+/* ---------- 1. Polices ---------- */
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Regular.otf"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Medium.otf"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-SemiBold.otf"); font-weight: 600 700; font-display: swap; }
+@font-face { font-family: "Inter Display"; src: url("../fonts/InterDisplay-ExtraBold.otf"); font-weight: 800; font-display: swap; }
+
+/* ---------- 2. Charte graphique (variables) ---------- */
+[data-bs-theme="dark"] {
+  --fond: #0a0a0a;
+  --surface: #141415;
+  --surface-2: #1d1d1f;
+  --bordure: #2c2c2f;
+  --texte: #f5f5f5;
+  --texte-doux: #a3a3a8;
+  --accent: #ffffff;
+  --accent-inverse: #0a0a0a;
+  color-scheme: dark;
+}
+:root, [data-bs-theme="light"] {
+  --fond: #ffffff;
+  --surface: #f6f6f7;
+  --surface-2: #ececee;
+  --bordure: #dcdce0;
+  --texte: #0a0a0a;
+  --texte-doux: #55555c;
+  --accent: #0a0a0a;
+  --accent-inverse: #ffffff;
+  color-scheme: light;
+}
+/* Adaptation des variables Bootstrap à la charte */
+html[data-bs-theme] {
+  --bs-body-bg: var(--fond);
+  --bs-body-color: var(--texte);
+  --bs-secondary-color: var(--texte-doux);
+  --bs-border-color: var(--bordure);
+  --bs-link-color: var(--texte);
+  --bs-link-color-rgb: 127, 127, 127;
+  --bs-link-hover-color: var(--texte-doux);
+  --bs-link-hover-color-rgb: 150, 150, 150;
+  --bs-body-font-family: "Inter", system-ui, sans-serif;
+  --bs-body-font-size: 1rem;
+  --bs-heading-color: inherit;
+  --bs-primary-rgb: 127, 127, 127;
+  --bs-code-color: var(--texte);
+}
+/* Neutralise les effets du thème Bootswatch livré dans vendor/ */
+.btn, .nav-link, .navbar-brand { text-shadow: none; }
+html { scroll-padding-top: 90px; }
+body { padding-top: 76px; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+a { color: var(--texte); }
+h1, h2, h3, .marque { font-family: "Inter Display", "Inter", sans-serif; font-weight: 800; letter-spacing: -.02em; }
+.sur-titre { text-transform: uppercase; letter-spacing: .22em; font-size: .75rem; color: var(--texte-doux); }
+.text-doux { color: var(--texte-doux) !important; }
+.section { padding: 4.5rem 0; }
+.section-alt { background: var(--surface); border-block: 1px solid var(--bordure); }
+
+/* ---------- 3. Menu de navigation fixe ---------- */
+.barre-nav { color: var(--texte); background-color: rgba(10,10,10,.96) !important; background-image: none !important; backdrop-filter: blur(12px); min-height: 76px; transition: box-shadow .3s; }
+.barre-nav.defile { box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.barre-nav .navbar-brand { color: #fff; font-size: 1.5rem; letter-spacing: .18em; }
+.barre-nav .point { color: #8d8d93; display: inline-block; transition: transform .3s; }
+.barre-nav .navbar-brand:hover .point { transform: translateY(-6px); }
+.barre-nav .nav-link { display: inline-block; position: relative; color: var(--texte-doux); font-size: .92rem; font-weight: 500; }
+.barre-nav .nav-link::after { content: ""; position: absolute; left: .5rem; right: .5rem; bottom: .15rem; height: 2px; background: var(--accent); transform: scaleX(0); transition: transform .25s; }
+.barre-nav .nav-link:hover, .barre-nav .nav-link:focus-visible, .barre-nav .nav-link.active { color: var(--texte); }
+.barre-nav .nav-link:hover::after, .barre-nav .nav-link.active::after { transform: scaleX(1); }
+.recherche-nav input { min-width: 0; }
+.badge-panier { background: var(--accent); color: var(--accent-inverse); }
+.badge-panier.rebond { animation: rebond .5s; }
+@keyframes rebond { 40% { transform: scale(1.5); } }
+@media (min-width: 1400px) { .recherche-nav { width: 250px; } }
+@media (max-width: 1399.98px) { .barre-nav .navbar-collapse { max-height: calc(100vh - 76px); overflow-y: auto; padding-bottom: .75rem; } }
+
+/* ---------- 4. Boutons (survol, clic, focus) ---------- */
+.btn { border-radius: 999px; font-weight: 600; transition: transform .15s, background-color .25s, color .25s, border-color .25s, box-shadow .25s; }
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: scale(.95); }
+.btn-primaire { --bs-btn-bg: var(--accent); --bs-btn-color: var(--accent-inverse); --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-bg: transparent; --bs-btn-hover-color: var(--texte); --bs-btn-hover-border-color: var(--accent);
+  --bs-btn-active-bg: var(--texte-doux); --bs-btn-active-color: var(--accent-inverse); --bs-btn-active-border-color: var(--texte-doux);
+  --bs-btn-disabled-bg: var(--surface-2); --bs-btn-disabled-color: var(--texte-doux); --bs-btn-disabled-border-color: var(--bordure); }
+.btn-contour { --bs-btn-color: var(--texte); --bs-btn-border-color: var(--bordure);
+  --bs-btn-hover-bg: var(--accent); --bs-btn-hover-color: var(--accent-inverse); --bs-btn-hover-border-color: var(--accent);
+  --bs-btn-active-bg: var(--texte-doux); --bs-btn-active-color: var(--accent-inverse); --bs-btn-active-border-color: var(--texte-doux); }
+/* État du bouton après un ajout au panier */
+.btn.ajoute, .btn.ajoute:hover { background: transparent; color: var(--texte); border: 1px dashed var(--accent); }
+
+/* ---------- 5. Cartes et images ---------- */
+.card, .bloc { background: var(--surface); border: 1px solid var(--bordure); border-radius: 18px; }
+.bloc { padding: 1.75rem; }
+.carte-anim { transition: transform .3s, border-color .3s, box-shadow .3s; }
+.carte-anim:hover { transform: translateY(-6px); border-color: var(--accent); box-shadow: 0 18px 40px rgba(0,0,0,.25); }
+.carte-produit { overflow: hidden; }
+.carte-produit .cadre { overflow: hidden; display: block; background: #0c0c0d; }
+.carte-produit img { transition: transform .5s; width: 100%; height: auto; }
+.carte-produit:hover img { transform: scale(1.08); }
+.carte-produit h2, .carte-produit h3 { font-size: 1.05rem; }
+.carte-produit h2 a, .carte-produit h3 a { text-decoration: none; }
+.prix { font-weight: 700; font-size: 1.15rem; white-space: nowrap; }
+
+/* ---------- 6. Accueil ---------- */
+.heros { text-align: center; padding: 4rem 0 3rem; }
+.heros h1 { font-size: clamp(2.4rem, 7vw, 5.2rem); line-height: 1.02; }
+.image-principale { width: 100%; height: auto; border-radius: 24px; border: 1px solid var(--bordure); animation: apparition 1s ease both; }
+@keyframes apparition { from { opacity: 0; transform: translateY(30px); } }
+.chiffre { font-size: 2.4rem; }
+.numero { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--accent); color: var(--accent-inverse); font-weight: 700; }
+
+/* ---------- 7. Formulaires ---------- */
+.form-control, .form-select { background-color: var(--fond); border-color: var(--bordure); border-radius: 12px; padding-block: .65rem; }
+.form-control:focus, .form-select:focus { background-color: var(--fond); border-color: var(--accent); box-shadow: 0 0 0 .2rem color-mix(in srgb, var(--accent) 18%, transparent); }
+.form-check-input:checked { background-color: #777; border-color: #777; }
+.form-check-input:focus { border-color: var(--accent); box-shadow: 0 0 0 .2rem color-mix(in srgb, var(--accent) 18%, transparent); }
+.input-group > .form-control, .input-group > .btn { border-radius: 999px; }
+.input-group > .form-control:not(:last-child) { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.input-group > .btn:not(:first-child) { border-top-left-radius: 0; border-bottom-left-radius: 0; }
+.input-group > .btn:hover { transform: none; }
+
+/* ---------- 8. Fiche produit et panier ---------- */
+.image-produit { width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--bordure); transition: opacity .25s; }
+.vignette { width: 84px; padding: 0; border: 2px solid var(--bordure); border-radius: 14px; overflow: hidden; background: none; transition: border-color .2s, transform .2s; }
+.vignette:hover { transform: translateY(-3px); }
+.vignette.active { border-color: var(--accent); }
+.vignette img { width: 100%; display: block; }
+.quantite { width: 150px; }
+.quantite input { text-align: center; }
+.table { --bs-table-bg: transparent; vertical-align: middle; }
+.miniature { width: 72px; height: 72px; border-radius: 12px; }
+@media (max-width: 767.98px) {
+  .table-panier thead { display: none; }
+  .table-panier tr { display: grid; grid-template-columns: 1fr 1fr; padding: .75rem 0; border-bottom: 1px solid var(--bordure); }
+  .table-panier td { border: 0; }
+  .table-panier td:first-child { grid-column: 1 / -1; }
+  .table-panier td[data-titre]::before { content: attr(data-titre); display: block; font-size: .75rem; color: var(--texte-doux); }
+}
+
+/* ---------- 9. FAQ, messages et pied de page ---------- */
+.accordion { --bs-accordion-bg: var(--surface); --bs-accordion-active-bg: var(--surface-2); --bs-accordion-active-color: var(--texte); --bs-accordion-btn-focus-box-shadow: 0 0 0 .15rem color-mix(in srgb, var(--accent) 30%, transparent); }
+[data-bs-theme="light"] .accordion-button::after { filter: grayscale(1) brightness(.2); }
+.alerte { border: 1px solid var(--accent); border-radius: 14px; padding: 1rem 1.25rem; background: var(--surface-2); }
+.toast { background: var(--accent); color: var(--accent-inverse); border: 0; }
+.modal-content { background: var(--surface); }
+footer { border-top: 1px solid var(--bordure); background: var(--surface); padding: 3.5rem 0 1.5rem; }
+footer a { color: var(--texte-doux); text-decoration: none; display: inline-block; transition: color .2s, transform .2s; }
+footer a:hover { color: var(--texte); transform: translateX(4px); }
+
+/* ---------- 10. Accessibilité ---------- */
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ---------- 11. Style moderne ---------- */
+.heros { background: radial-gradient(circle at 50% 0, #ececf0, #fff 65%); }
+.etiquette { background: var(--accent); color: var(--accent-inverse); padding: .55rem 1rem; font-weight: 500; }
+.image-principale { box-shadow: 0 30px 60px -30px rgba(0,0,0,.35); }
+.atout { display: flex; flex-direction: column; padding: 1.1rem; }
+.card, .bloc { box-shadow: 0 10px 30px -20px rgba(0,0,0,.25); }
+.card, .section-alt .bloc { background: #fff; }
+.carte-produit .cadre { background: #ececef; }
+.revele { opacity: 0; translate: 0 28px; }
+.revele.visible { opacity: 1; translate: 0 0; }
+.card.revele, .bloc.revele { transition: opacity .6s, translate .6s, transform .3s, border-color .3s, box-shadow .3s; }
+.haut-page { position: fixed; left: 1.25rem; bottom: 1.25rem; z-index: 1020; width: 48px; height: 48px; opacity: 0; visibility: hidden; }
+.haut-page.visible { opacity: 1; visibility: visible; }

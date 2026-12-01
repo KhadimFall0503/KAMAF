@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connexion | KAMAF</title>
+  <meta name="description" content="Connectez-vous à votre compte KAMAF.">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable position-fixed top-0 start-0 z-3 btn btn-primaire m-2" style="z-index:2000!important" href="#contenu">Aller au contenu</a>
+
+  <header>
+    <nav class="navbar navbar-expand-xxl navbar-dark bg-dark fixed-top barre-nav" data-bs-theme="dark" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand marque" href="menu.html">
+          KAMAF<span class="point">.</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="menu.html">Accueil</a></li><li class="nav-item"><a class="nav-link" href="produits.html">Produits</a></li><li class="nav-item"><a class="nav-link" href="services.html">Services</a></li><li class="nav-item"><a class="nav-link" href="a-propos.html">À propos</a></li><li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <form class="recherche-nav me-xxl-3 my-2 my-xxl-0" action="produits.html" method="get" role="search">
+            <div class="input-group">
+              <input class="form-control" type="search" name="q" placeholder="Rechercher…" aria-label="Rechercher un produit par mots-clés">
+              <button class="btn btn-contour" type="submit">OK</button>
+            </div>
+          </form>
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <a class="btn btn-sm btn-contour" id="lien-connexion" href="connexion.html">Connexion</a>
+            <a class="btn btn-sm btn-contour" href="inscription.html">Inscription</a>
+            <a class="btn btn-sm btn-primaire" href="panier.html">Panier <span class="badge badge-panier ms-1 border" id="compteur-panier">0</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="container pt-5 pb-4 text-center">
+      <p class="sur-titre">Compte client</p>
+      <h1 class="display-5">Connexion</h1>
+      <p class="lead text-doux mx-auto" style="max-width:640px">Accédez à votre compte avec votre nom d'utilisateur ou votre courriel.</p>
+    </section>
+    <section class="container pb-5" style="max-width:520px">
+      <div class="alerte d-none mb-3" id="message-connexion" role="alert"></div>
+      <div class="bloc text-center d-none" id="zone-session"><h2 class="h4">Bonjour <span id="nom-session"></span> !</h2><p class="text-doux">Vous êtes connecté.</p><a class="btn btn-primaire me-2" href="produits.html">Magasiner</a><button class="btn btn-contour" type="button" id="deconnexion">Se déconnecter</button></div>
+      <form class="bloc" id="formulaire-connexion" novalidate>
+        <div class="row g-3">
+          <div class="col-12"><label class="form-label" for="identifiant">Nom d'utilisateur ou courriel <span aria-hidden="true">*</span></label><input class="form-control" type="text" id="identifiant" name="identifiant" required autocomplete="username"><div class="invalid-feedback">Ce champ est obligatoire.</div></div>
+          <div class="col-12"><label class="form-label" for="mdp">Mot de passe <span aria-hidden="true">*</span></label><input class="form-control" type="password" id="mdp" name="mdp" required data-mdp autocomplete="current-password"><div class="invalid-feedback">Ce champ est obligatoire.</div></div>
+          <div class="col-12"><label class="form-label" for="mdp2">Confirmation du mot de passe <span aria-hidden="true">*</span></label><input class="form-control" type="password" id="mdp2" name="mdp2" required data-mdp autocomplete="current-password"><div class="invalid-feedback">Les mots de passe doivent être identiques.</div></div>
+          <div class="col-12 form-check ms-2"><input class="form-check-input" type="checkbox" id="voir" data-afficher-mdp><label class="form-check-label" for="voir">Afficher le mot de passe</label></div>
+          <div class="col-12"><button class="btn btn-primaire btn-lg w-100" type="submit">Se connecter</button></div>
+        </div>
+      </form>
+      <p class="text-center text-doux mt-3">Pas encore de compte ? <a href="inscription.html">Créer un compte</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <p class="marque fs-5 mb-2">KAMAF</p>
+          <p class="text-doux">Des objets technologiques sobres, utiles et durables. Montréal, Québec.</p>
+        </div>
+        <div class="col-6 col-lg-2"><h2 class="h6">Boutique</h2><ul class="list-unstyled"><li><a href="produits.html">Catalogue</a></li><li><a href="panier.html">Panier</a></li><li><a href="services.html">Services</a></li></ul></div>
+        <div class="col-6 col-lg-3"><h2 class="h6">Mon compte</h2><ul class="list-unstyled"><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li></ul></div>
+        <div class="col-6 col-lg-3"><h2 class="h6">Informations</h2><ul class="list-unstyled"><li><a href="a-propos.html">À propos</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="a-propos.html#mentions">Mentions légales</a></li></ul></div>
+      </div>
+      <hr>
+      <p class="small text-doux mb-0">© 2026 KAMAF. Boutique fictive.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="btn btn-primaire haut-page" id="haut-page" aria-label="Revenir en haut de la page">↑</button>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="zone-notifications" aria-live="polite"></div>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/produits.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos | KAMAF</title>
+  <meta name="description" content="L&#x27;histoire, la mission et les mentions légales de KAMAF.">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable position-fixed top-0 start-0 z-3 btn btn-primaire m-2" style="z-index:2000!important" href="#contenu">Aller au contenu</a>
+
+  <header>
+    <nav class="navbar navbar-expand-xxl navbar-dark bg-dark fixed-top barre-nav" data-bs-theme="dark" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand marque" href="menu.html">
+          KAMAF<span class="point">.</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="menu.html">Accueil</a></li><li class="nav-item"><a class="nav-link" href="produits.html">Produits</a></li><li class="nav-item"><a class="nav-link" href="services.html">Services</a></li><li class="nav-item"><a class="nav-link active" aria-current="page" href="a-propos.html">À propos</a></li><li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <form class="recherche-nav me-xxl-3 my-2 my-xxl-0" action="produits.html" method="get" role="search">
+            <div class="input-group">
+              <input class="form-control" type="search" name="q" placeholder="Rechercher…" aria-label="Rechercher un produit par mots-clés">
+              <button class="btn btn-contour" type="submit">OK</button>
+            </div>
+          </form>
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <a class="btn btn-sm btn-contour" id="lien-connexion" href="connexion.html">Connexion</a>
+            <a class="btn btn-sm btn-contour" href="inscription.html">Inscription</a>
+            <a class="btn btn-sm btn-primaire" href="panier.html">Panier <span class="badge badge-panier ms-1 border" id="compteur-panier">0</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="container pt-5 pb-4 text-center">
+      <p class="sur-titre">Qui sommes-nous</p>
+      <h1 class="display-5">À propos</h1>
+      <p class="lead text-doux mx-auto" style="max-width:640px">Une boutique imaginée autour d'une idée simple : moins, mais mieux.</p>
+    </section>
+    <section class="container pb-5">
+      <div class="row g-4 g-lg-5 align-items-center">
+        <div class="col-lg-6"><img class="image-produit" src="images/boutique.jpg" alt="Illustration de la vitrine de la boutique KAMAF" width="1200" height="700"></div>
+        <div class="col-lg-6"><h2>Notre histoire</h2><p class="text-doux">KAMAF est une boutique fictive de Montréal, créée dans le cadre d'un projet de conception Web. Elle réunit des accessoires technologiques au design sobre, pour étudier et travailler confortablement.</p><h2 class="h4 mt-4">Notre mission</h2><p class="text-doux">Aider chacun à choisir le bon produit grâce à une information claire et un service attentif.</p></div>
+      </div>
+    </section>
+    <section class="section section-alt"><div class="container"><h2 class="text-center mb-4">Nos engagements</h2><div class="row g-4"><div class="col-md-4"><article class="bloc carte-anim h-100"><span class="numero mb-3">01</span><h3 class="h5">Sélectionner</h3><p class="text-doux mb-0">Un catalogue court, où chaque article a sa raison d'être.</p></article></div><div class="col-md-4"><article class="bloc carte-anim h-100"><span class="numero mb-3">02</span><h3 class="h5">Conseiller</h3><p class="text-doux mb-0">Des fiches techniques complètes et comparables.</p></article></div><div class="col-md-4"><article class="bloc carte-anim h-100"><span class="numero mb-3">03</span><h3 class="h5">Accompagner</h3><p class="text-doux mb-0">Un soutien disponible avant et après la commande.</p></article></div></div></div></section>
+    <section class="section" id="mentions" aria-labelledby="titre-mentions"><div class="container" style="max-width:820px"><h2 id="titre-mentions">Mentions légales</h2>
+      <h3 class="h5 mt-4">Éditeur</h3><p class="text-doux">Projet scolaire réalisé à l'Institut Teccart. La boutique, ses produits et ses coordonnées sont fictifs.</p>
+      <h3 class="h5">Données personnelles</h3><p class="text-doux">Les renseignements saisis restent dans le stockage local de votre navigateur et ne sont transmis à aucun serveur. N'utilisez pas de mot de passe réel.</p>
+      <h3 class="h5">Crédits</h3><p class="text-doux mb-0">Cadriciel Bootstrap 5.3 avec base Bootswatch (licence MIT). Police Inter (SIL Open Font License). Illustrations originales.</p></div></section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <p class="marque fs-5 mb-2">KAMAF</p>
+          <p class="text-doux">Des objets technologiques sobres, utiles et durables. Montréal, Québec.</p>
+        </div>
+        <div class="col-6 col-lg-2"><h2 class="h6">Boutique</h2><ul class="list-unstyled"><li><a href="produits.html">Catalogue</a></li><li><a href="panier.html">Panier</a></li><li><a href="services.html">Services</a></li></ul></div>
+        <div class="col-6 col-lg-3"><h2 class="h6">Mon compte</h2><ul class="list-unstyled"><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li></ul></div>
+        <div class="col-6 col-lg-3"><h2 class="h6">Informations</h2><ul class="list-unstyled"><li><a href="a-propos.html">À propos</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="a-propos.html#mentions">Mentions légales</a></li></ul></div>
+      </div>
+      <hr>
+      <p class="small text-doux mb-0">© 2026 KAMAF. Boutique fictive.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="btn btn-primaire haut-page" id="haut-page" aria-label="Revenir en haut de la page">↑</button>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="zone-notifications" aria-live="polite"></div>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/produits.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

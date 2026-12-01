@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil | KAMAF</title>
+  <meta name="description" content="KAMAF, boutique en ligne d&#x27;accessoires technologiques : audio, bureautique, objets connectés.">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable position-fixed top-0 start-0 z-3 btn btn-primaire m-2" style="z-index:2000!important" href="#contenu">Aller au contenu</a>
+
+  <header>
+    <nav class="navbar navbar-expand-xxl navbar-dark bg-dark fixed-top barre-nav" data-bs-theme="dark" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand marque" href="menu.html">
+          KAMAF<span class="point">.</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="menu.html">Accueil</a></li><li class="nav-item"><a class="nav-link" href="produits.html">Produits</a></li><li class="nav-item"><a class="nav-link" href="services.html">Services</a></li><li class="nav-item"><a class="nav-link" href="a-propos.html">À propos</a></li><li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <form class="recherche-nav me-xxl-3 my-2 my-xxl-0" action="produits.html" method="get" role="search">
+            <div class="input-group">
+              <input class="form-control" type="search" name="q" placeholder="Rechercher…" aria-label="Rechercher un produit par mots-clés">
+              <button class="btn btn-contour" type="submit">OK</button>
+            </div>
+          </form>
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <a class="btn btn-sm btn-contour" id="lien-connexion" href="connexion.html">Connexion</a>
+            <a class="btn btn-sm btn-contour" href="inscription.html">Inscription</a>
+            <a class="btn btn-sm btn-primaire" href="panier.html">Panier <span class="badge badge-panier ms-1 border" id="compteur-panier">0</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="heros">
+      <div class="container text-center">
+        <span class="badge rounded-pill etiquette mb-3">Nouvelle collection</span>
+        <h1>La technologie,<br>à l'essentiel.</h1>
+        <p class="lead text-doux mx-auto mb-4" style="max-width:620px">Audio, bureautique, objets connectés et accessoires choisis pour leur qualité et leur design sobre.</p>
+        <div class="d-flex justify-content-center flex-wrap gap-3 mb-5">
+          <a class="btn btn-primaire btn-lg" href="produits.html">Voir les produits</a>
+          <a class="btn btn-contour btn-lg" href="a-propos.html">Notre histoire</a>
+        </div>
+        <img class="image-principale" src="images/banniere.jpg" alt="Casque, montre, écouteurs, enceinte, lampe et sac à dos KAMAF" width="1600" height="760">
+        <div class="row g-3 mt-3">
+          <div class="col-md-4"><div class="bloc atout"><strong>Livraison gratuite</strong><span class="text-doux">dès 100&nbsp;$</span></div></div>
+          <div class="col-md-4"><div class="bloc atout"><strong>Retour facile</strong><span class="text-doux">pendant 30 jours</span></div></div>
+          <div class="col-md-4"><div class="bloc atout"><strong>Garantie</strong><span class="text-doux">1 an sur tous les produits</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="titre-boutique">
+      <div class="container">
+        <div class="text-center mb-5"><p class="sur-titre">La boutique</p><h2 id="titre-boutique">Notre mission et nos valeurs</h2>
+        <p class="text-doux mx-auto" style="max-width:680px">KAMAF propose des accessoires technologiques pour les étudiants, les professionnels et les passionnés. Notre mission : offrir des produits fiables, élégants et accessibles qui simplifient le quotidien.</p></div>
+        <div class="row g-4"><div class="col-md-4"><article class="bloc carte-anim h-100"><span class="numero mb-3">01</span><h3 class="h5">Qualité</h3><p class="text-doux mb-0">Chaque produit est sélectionné pour sa solidité et sa facilité d'utilisation.</p></article></div><div class="col-md-4"><article class="bloc carte-anim h-100"><span class="numero mb-3">02</span><h3 class="h5">Transparence</h3><p class="text-doux mb-0">Des prix clairs, des fiches complètes et des conditions faciles à comprendre.</p></article></div><div class="col-md-4"><article class="bloc carte-anim h-100"><span class="numero mb-3">03</span><h3 class="h5">Durabilité</h3><p class="text-doux mb-0">Des objets conçus pour durer et des emballages réduits.</p></article></div></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="titre-vedettes">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4"><div><p class="sur-titre">Sélection</p><h2 id="titre-vedettes" class="mb-0">Produits phares</h2></div><a class="btn btn-contour" href="produits.html">Tout le catalogue</a></div>
+        <div class="row g-4"><article class="col-12 col-sm-6 col-lg-3" data-produit="casque">
+          <div class="card carte-produit carte-anim h-100">
+            <a class="cadre" href="produit-casque.html"><img src="images/produits/casque.jpg" class="card-img-top" alt="Casque Aura Pro" width="600" height="600" loading="lazy"></a>
+            <div class="card-body d-flex flex-column">
+              <p class="sur-titre mb-1">Audio</p>
+              <h3><a href="produit-casque.html">Casque Aura Pro</a></h3>
+              <p class="text-doux small flex-grow-1">Casque sans fil à réduction de bruit active.</p>
+              <p class="prix">229,99&nbsp;$</p>
+              <button type="button" class="btn btn-primaire w-100" data-ajouter="casque">Ajouter au panier</button>
+              <a class="btn btn-contour w-100 mt-2" href="produit-casque.html">Voir le détail</a>
+            </div>
+          </div>
+        </article><article class="col-12 col-sm-6 col-lg-3" data-produit="montre">
+          <div class="card carte-produit carte-anim h-100">
+            <a class="cadre" href="produit-montre.html"><img src="images/produits/montre.jpg" class="card-img-top" alt="Montre Orbit S" width="600" height="600" loading="lazy"></a>
+            <div class="card-body d-flex flex-column">
+              <p class="sur-titre mb-1">Objets connectés</p>
+              <h3><a href="produit-montre.html">Montre Orbit S</a></h3>
+              <p class="text-doux small flex-grow-1">Montre connectée pour le suivi d'activité.</p>
+              <p class="prix">189,99&nbsp;$</p>
+              <button type="button" class="btn btn-primaire w-100" data-ajouter="montre">Ajouter au panier</button>
+              <a class="btn btn-contour w-100 mt-2" href="produit-montre.html">Voir le détail</a>
+            </div>
+          </div>
+        </article><article class="col-12 col-sm-6 col-lg-3" data-produit="clavier">
+          <div class="card carte-produit carte-anim h-100">
+            <a class="cadre" href="produit-clavier.html"><img src="images/produits/clavier.jpg" class="card-img-top" alt="Clavier Mécanique K75" width="600" height="600" loading="lazy"></a>
+            <div class="card-body d-flex flex-column">
+              <p class="sur-titre mb-1">Bureautique</p>
+              <h3><a href="produit-clavier.html">Clavier Mécanique K75</a></h3>
+              <p class="text-doux small flex-grow-1">Clavier mécanique compact et rétroéclairé.</p>
+              <p class="prix">149,99&nbsp;$</p>
+              <button type="button" class="btn btn-primaire w-100" data-ajouter="clavier">Ajouter au panier</button>
+              <a class="btn btn-contour w-100 mt-2" href="produit-clavier.html">Voir le détail</a>
+            </div>
+          </div>
+        </article><article class="col-12 col-sm-6 col-lg-3" data-produit="sac">
+          <div class="card carte-produit carte-anim h-100">
+            <a class="cadre" href="produit-sac.html"><img src="images/produits/sac.jpg" class="card-img-top" alt="Sac à dos Urban 22" width="600" height="600" loading="lazy"></a>
+            <div class="card-body d-flex flex-column">
+              <p class="sur-titre mb-1">Accessoires</p>
+              <h3><a href="produit-sac.html">Sac à dos Urban 22</a></h3>
+              <p class="text-doux small flex-grow-1">Sac à dos résistant pour ordinateur portable.</p>
+              <p class="prix">89,99&nbsp;$</p>
+              <button type="button" class="btn btn-primaire w-100" data-ajouter="sac">Ajouter au panier</button>
+              <a class="btn btn-contour w-100 mt-2" href="produit-sac.html">Voir le détail</a>
+            </div>
+          </div>
+        </article></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="titre-avis">
+      <div class="container">
+        <h2 id="titre-avis" class="text-center mb-4">Avis de clients <span class="fs-6 text-doux">(exemples fictifs)</span></h2>
+        <div id="carrousel-avis" class="carousel slide text-center mx-auto" style="max-width:720px" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active"><blockquote class="px-5"><p class="fs-4">« Le casque est confortable et l'autonomie impressionnante. »</p><p class="blockquote-footer">Client exemple A</p></blockquote></div>
+            <div class="carousel-item"><blockquote class="px-5"><p class="fs-4">« Site clair, commande simple, produit conforme à la description. »</p><p class="blockquote-footer">Client exemple B</p></blockquote></div>
+            <div class="carousel-item"><blockquote class="px-5"><p class="fs-4">« Le sac à dos protège très bien mon ordinateur. »</p><p class="blockquote-footer">Client exemple C</p></blockquote></div>
+          </div>
+          <div class="d-flex justify-content-center gap-2"><button class="btn btn-contour btn-sm" type="button" data-bs-target="#carrousel-avis" data-bs-slide="prev">← Précédent</button><button class="btn btn-contour btn-sm" type="button" data-bs-target="#carrousel-avis" data-bs-slide="next">Suivant →</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <p class="marque fs-5 mb-2">KAMAF</p>
+          <p class="text-doux">Des objets technologiques sobres, utiles et durables. Montréal, Québec.</p>
+        </div>
+        <div class="col-6 col-lg-2"><h2 class="h6">Boutique</h2><ul class="list-unstyled"><li><a href="produits.html">Catalogue</a></li><li><a href="panier.html">Panier</a></li><li><a href="services.html">Services</a></li></ul></div>
+        <div class="col-6 col-lg-3"><h2 class="h6">Mon compte</h2><ul class="list-unstyled"><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li></ul></div>
+        <div class="col-6 col-lg-3"><h2 class="h6">Informations</h2><ul class="list-unstyled"><li><a href="a-propos.html">À propos</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="a-propos.html#mentions">Mentions légales</a></li></ul></div>
+      </div>
+      <hr>
+      <p class="small text-doux mb-0">© 2026 KAMAF. Boutique fictive.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="btn btn-primaire haut-page" id="haut-page" aria-label="Revenir en haut de la page">↑</button>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="zone-notifications" aria-live="polite"></div>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/produits.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
